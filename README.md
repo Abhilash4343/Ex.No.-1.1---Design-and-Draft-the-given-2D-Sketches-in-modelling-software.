@@ -14,27 +14,81 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ## PROCEDURE
 
 **Procedure:**
+1. Open Autodesk Fusion 360 software.
 
-1. Open Autodesk Fusion 360 and create a new design.
-2. Select the XY plane and start a new sketch.
-3. Draw the required circles using the Circle tool.
-4. Use the Line and Arc tools to create the outer shape.
-5. Connect the circles and curves to form the required design.
-6. Use the Trim tool to remove unwanted lines.
-7. Apply the given dimensions using the Dimension tool.
-8. Add the required constraints to make the sketch accurate.
-9. Check all dimensions and complete the sketch.
-10. Save the design.
+
+
+2. Create a new design file.
+
+
+
+3. Select the Sketch option from the toolbar.
+
+
+
+4. qChoose the required sketch plane.
+
+
+
+5. Draw the basic outer shape using the Line tool.
+
+
+
+    6.Use the Circle tool to create circular shapes.
+
+
+
+    7.Use the Arc tool to draw curved portions.
+
+
+
+    8.Create the inner design using circles and arcs.
+
+
+
+   9.Use the Trim tool to remove unwanted lines.
+
+
+
+  10.Apply the required dimensions using the Dimension tool.
+
+
+
+  11.Adjust the circles and curves according to the given measurements.
+
+
+
+  12.Align the design properly with the horizontal and vertical axes.
+
+
+
+  13.Check the sketch for missing or unwanted lines.
+
+
+
+  14.Make sure the required profiles are properly connected.
+
+
+
+ 15.Verify all dimensions and the overall shape.
+
+
+
+  16.Click on Finish Sketch to complete the sketch.
+  
+<img width="710" height="647" alt="Screenshot 2026-12-02 204732" src="https://github.com/user-attachments/assets/50f175ea-cedd-461c-bc4c-2ee1cf28ebd9" />
+
+
 
     
-<img width="710" height="685" alt="image" src="https://github.com/user-attachments/assets/aa021484-00d4-465d-9405-ae8c004f5bd7" />
+
 
 
 ## SKETCHS
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-<img width="722" height="737" alt="image" src="https://github.com/user-attachments/assets/468d855b-3b82-4634-a44a-9ca0e2c94c37" />
+[EXP1.1 Drawing.pdf](https://github.com/user-attachments/files/35750457/EXP1.1.Drawing.pdf)
 
 
 ## RESULT
